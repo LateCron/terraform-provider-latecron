@@ -1,0 +1,21 @@
+---
+page_title: "LateCron Provider"
+description: |-
+  The LateCron provider manages cron job monitors, scheduled HTTP executions, and alert channels.
+---
+
+# LateCron Provider
+
+The LateCron provider lets you manage [LateCron](https://latecron.dev) resources as infrastructure-as-code.
+
+## Getting an API key
+
+1. Sign up at [latecron.dev](https://latecron.dev) (Pro plan or higher required for API access)
+2. Go to **Settings > API Keys**
+3. Create a new key and copy the value
+
+## Example Usage
+
+{{ tffile "examples/provider/provider.tf" }}
+
+{{ .SchemaMarkdown | trimspace }}
